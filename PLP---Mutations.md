@@ -37,28 +37,28 @@ Um programa é um comando
 #Exemplo - https://www.cin.ufpe.br/~in1007/linguagens/Imperativa2/imperativa2.html - Arquivos compactados
 
 293
-static final public Valor PValorBooleano() throws ParseException {
-    trace_call("PValorBooleano");
-    try {
-      switch ((jj_ntk==-1)?jj_ntk():jj_ntk) {
-      case FALSE:
-        jj_consume_token(FALSE);
-                    {if (true) return new ValorBooleano(false);}
-        break;
-      case TRUE:
-        jj_consume_token(TRUE);
-                    {if (true) return new ValorBooleano(true);}
-        break;
-      default:
-        jj_la1[2] = jj_gen;
-        jj_consume_token(-1);
-        throw new ParseException();
-      }
-    throw new Error("Missing return statement in function");
-    } finally {
-      trace_return("PValorBooleano");
-    }
-  }
+`static final public Valor PValorBooleano() throws ParseException {`
+    `trace_call("PValorBooleano");`
+    `try {`
+      `switch ((jj_ntk==-1)?jj_ntk():jj_ntk) {`
+      `case FALSE:`
+        `jj_consume_token(FALSE);`
+                    `{if (true) return new ValorBooleano(false);}`
+        `break;`
+      `case TRUE:`
+        `jj_consume_token(TRUE);`
+                    `{if (true) return new ValorBooleano(true);}`
+        `break;`
+      `default:`
+        `jj_la1[2] = jj_gen;`
+        `jj_consume_token(-1);`
+        `throw new ParseException();`
+      `}`
+    `throw new Error("Missing return statement in function");`
+    `} finally {`
+      `trace_return("PValorBooleano");`
+    `}`
+  `}`
 314
 
 
