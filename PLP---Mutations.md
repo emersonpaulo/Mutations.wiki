@@ -37,7 +37,9 @@ Um programa é um comando
 #Exemplo - https://www.cin.ufpe.br/~in1007/linguagens/Imperativa2/imperativa2.html - Arquivos compactados
 
 293
-`static final public Valor PValorBooleano() throws ParseException {
+
+static final public Valor PValorBooleano() throws ParseException {
+
     trace_call("PValorBooleano");
     try {
       switch ((jj_ntk==-1)?jj_ntk():jj_ntk) {
@@ -58,7 +60,11 @@ Um programa é um comando
     } finally {
       trace_return("PValorBooleano");
     }
-  }`
+
+  }
+
+
+
 314
 
 
