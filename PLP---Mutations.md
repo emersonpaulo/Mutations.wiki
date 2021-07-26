@@ -23,7 +23,7 @@ O paradigma imperativo está baseado na idéia de um estado que sofre modificaç
 O elemento central de um programa imperativo é o comando, que pode ser primitivo (como atribuição, leitura e escrita) ou composto, como seqüência, condicional e iteração. Um importante mecanismo de estruturação das linguagens imperativas é o procedimento, que, como uma função, pode ser parametrizado, mas tem como corpo um comando, ao invés de uma expressão. Em geral, um programa em uma linguagem imperativa deixa de ser uma expressão e passa a ser um comando. 
 
 
- 
+
 
 # Linguagem Imperativa 2
 Estende a Linguagem Imperativa 1 com procedimentos parametrizados e recursivos.
@@ -33,43 +33,116 @@ um mapeamento de identificadores (nomes de procedimentos) em definições de pro
 Procedimentos não possuem status de valor
 Um programa é um comando
 
+**Fontes**
+Programa ::= Comando
 
-#Exemplo - https://www.cin.ufpe.br/~in1007/linguagens/Imperativa2/imperativa2.html - Arquivos compactados
+Comando ::= Atribuicao
 
-293
+| ComandoDeclaracao
 
-static final public Valor PValorBooleano() throws ParseException {
+| While
 
-    trace_call("PValorBooleano");
-    try {
-      switch ((jj_ntk==-1)?jj_ntk():jj_ntk) {
-      case FALSE:
-        jj_consume_token(FALSE);
-                    {if (true) return new ValorBooleano(false);}
-        break;
-      case TRUE:
-        jj_consume_token(TRUE);
-                    {if (true) return new ValorBooleano(true);}
-        break;
-      default:
-        jj_la1[2] = jj_gen;
-        jj_consume_token(-1);
-        throw new ParseException();
-      }
-    throw new Error("Missing return statement in function");
-    } finally {
-      trace_return("PValorBooleano");
-    }
+| IfThenElse
 
-  }
+| IO
+
+| Comando ";" Comando
+
+| Skip
+
+| ChamadaProcedimento
+
+Skip ::=
+
+Atribuicao ::= Id ":=" Expressao
+
+Expressao ::= Valor | ExpUnaria | ExpBinaria | Id
+
+Valor ::= ValorConcreto
+
+ValorConcreto ::= ValorInteiro | ValorBooleano | ValorString
+
+ExpUnaria ::= "-" Expressao | "not" Expressao | "length" Expressao
+
+ExpBinaria ::= Expressao "+" Expressao
+
+| Expressao "-" Expressao
+
+| Expressao "and" Expressao
+
+| Expressao "or" Expressao
+
+| Expressao "==" Expressao
+
+| Expressao "++" Expressao
+
+ComandoDeclaracao :: = "{" Declaracao ";" Comando "}"
+
+Declaracao ::= DeclaracaoVariavel
+
+| DeclaracaoProcedimento
+
+| DeclaracaoComposta
+
+DeclaracaoVariavel ::= "var" Id "=" Expressao 
+
+DeclaracaoComposta ::= Declaracao "," Declaracao
+
+DeclaracaoProcedimento ::= "proc" Id "(" [ ListaDeclaracaoParametro ] ")" "{" Comando "}"
+
+ListaDeclaracaoParametro ::= Tipo Id | Tipo Id "," ListaDeclaracaoParametro
+
+Tipo ::= "string" | "int" | "boolean"
+
+While ::= "while" Expressao "do" Comando
+
+IfThenElse ::= "if" Expressao "then" Comando "else" Comando
+
+IO ::= "write" "(" Expressao ")" | "read" "(" Id ")"
+
+ChamadaProcedimento ::= "call" Id "(" [ ListaExpressao ] ")" 
+
+ListaExpressao ::= Expressao | Expressao, ListaExpressao
 
 
 
-314
+Exemplo - Calculadora
+
+{
+    classe Calculadora {
+        int valor = 0;
+        proc setValor(int valor) {
+            this.valor := valor
+        },
+        proc soma(int valor) {
+            this.valor := this.valor + valor
+        },
+        proc subtrai(int valor) {
+            this.valor := this.valor - valor
+        },
+        proc print() {
+            write(this.valor)
+        }
+    };
+
+Exemplo - Teste unitátio
+
+test soma() {
+            (this).calc.setValor(3);
+            (this).calc.soma(2);
+            assert(5, ((this).calc).valor)
+        },
 
 
+Exemplo - Teste de Mutação
 
-#Exemplo aplicado a Mutation
+proc MutSoma(int valor) {
+            this.valor := this.valor += valor
+        },
+
+Resultado esperado
+
+
 
 
 
