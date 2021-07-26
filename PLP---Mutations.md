@@ -129,14 +129,16 @@ Exemplo - Calculadora
 
 ### **Exemplo - Teste unitátio**
 
-`
-test soma() {
-            (this).calc.setValor(3);
-            (this).calc.soma(2);
-            assert(5, ((this).calc).valor)
-        },
+`test soma() {`
 
-`
+            `(this).calc.setValor(3);`
+
+            `(this).calc.soma(2);`
+
+            `assert(5, ((this).calc).valor)`
+
+        `},`
+
 
 
 ### Exemplo - Teste de Mutação
