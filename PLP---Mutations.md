@@ -34,7 +34,8 @@ Procedimentos não possuem status de valor
 Um programa é um comando
 
 **Fontes**
-Programa ::= Comando
+
+`Programa ::= Comando
 
 Comando ::= Atribuicao
 
@@ -102,13 +103,13 @@ IO ::= "write" "(" Expressao ")" | "read" "(" Id ")"
 
 ChamadaProcedimento ::= "call" Id "(" [ ListaExpressao ] ")" 
 
-ListaExpressao ::= Expressao | Expressao, ListaExpressao
+ListaExpressao ::= Expressao | Expressao, ListaExpressao`
 
 
 
 Exemplo - Calculadora
 
-{
+`{
     classe Calculadora {
         int valor = 0;
         proc setValor(int valor) {
@@ -124,21 +125,22 @@ Exemplo - Calculadora
             write(this.valor)
         }
     };
+`
 
-Exemplo - Teste unitátio
+### **Exemplo - Teste unitátio**
 
-test soma() {
-            (this).calc.setValor(3);
-            (this).calc.soma(2);
-            assert(5, ((this).calc).valor)
-        },
+`test soma() {`
+            `(this).calc.setValor(3);`
+            `(this).calc.soma(2);`
+            `assert(5, ((this).calc).valor)`
+        `},`
 
 
-Exemplo - Teste de Mutação
+### Exemplo - Teste de Mutação
 
-proc MutSoma(int valor) {
+`proc MutSoma(int valor) {
             this.valor := this.valor += valor
-        },
+        },`
 
 Resultado esperado
 
