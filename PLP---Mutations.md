@@ -109,39 +109,39 @@ ListaExpressao ::= Expressao | Expressao, ListaExpressao`
 
 Exemplo - Calculadora
 
-`{`
-    `classe Calculadora {`
-        `int valor = 0;`
-        `proc setValor(int valor) {`
-            `this.valor := valor`
-        `},`
-        `proc soma(int valor) {`
-            `this.valor := this.valor + valor`
-        `},`
-        `proc subtrai(int valor) {`
-            `this.valor := this.valor - valor`
-        `},`
-        `proc print() {`
-            `write(this.valor)`
-        `}`
-    `};`
+```{
+    classe Calculadora {
+        int valor = 0;
+        proc setValor(int valor) {
+            this.valor := valor
+        },
+        proc soma(int valor) {
+            this.valor := this.valor + valor
+        },
+        proc subtrai(int valor) {
+            this.valor := this.valor - valor
+        },
+        proc print() {
+            write(this.valor)
+        }
+    };
 
 
 ### **Exemplo - Teste unitátio**
 
-`test soma() {`
-            `(this).calc.setValor(3);`
-            `(this).calc.soma(2);`
-            `assert(5, ((this).calc).valor)`
-        `},`
+test soma() {
+            (this).calc.setValor(3);
+            (this).calc.soma(2);
+            assert(5, ((this).calc).valor)
+        },
 
 
 
 ### Exemplo - Teste de Mutação
 
-`proc MutSoma(int valor) {`
-            `this.valor := this.valor += valor`
-        `},`
+proc MutSoma(int valor) {
+            this.valor := this.valor += valor
+        },```
 
 Resultado esperado
 
