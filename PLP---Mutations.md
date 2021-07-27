@@ -135,7 +135,7 @@ A partir daqui é que iria entrar no contexto da classe Programa que chamaria a 
 
 
 
-![MutateTest](https://drive.google.com/file/d/1EdWd9q-4YKCTt33dgK__gRzw_t7htQbg/view?usp=sharing)
+
 
 Código completo do projeto, disponível em: [Projeto Mutate PLP - Vitoria Pena](https://github.com/vitoriapena/PLP)
 
