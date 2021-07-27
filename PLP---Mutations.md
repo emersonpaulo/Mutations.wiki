@@ -112,7 +112,9 @@ ListaExpressao ::= Expressao | Expressao, ListaExpressao`
 Importação de _ExpMaiorQue_ e _ExpMenorQue_ da linguagem **Funcional3**:
 Funcional3/src/lf3/plp/functional3/expression/ExpMaiorQue.java
 Funcional3/src/lf3/plp/functional3/expression/ExpMenorQue.java
+
 Novo Path:
+
 Imperativa2/src/li2/plp/expressions2/expression/ExpMaiorQue.java
 Imperativa2/src/li2/plp/expressions2/expression/ExpMenorQue.java
 
