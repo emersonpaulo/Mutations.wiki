@@ -106,50 +106,52 @@ ChamadaProcedimento ::= "call" Id "(" [ ListaExpressao ] ")"
 ListaExpressao ::= Expressao | Expressao, ListaExpressao`
 
 
-
-Exemplo - Calculadora
-
-```{
-    classe Calculadora {
-        int valor = 0;
-        proc setValor(int valor) {
-            this.valor := valor
-        },
-        proc soma(int valor) {
-            this.valor := this.valor + valor
-        },
-        proc subtrai(int valor) {
-            this.valor := this.valor - valor
-        },
-        proc print() {
-            write(this.valor)
-        }
-    };
+# Alterações do projeto
 
 
-### **Exemplo - Teste unitátio**
+Importação de _ExpMaiorQue_ e _ExpMenorQue_ da linguagem **Funcional3**:
+Funcional3/src/lf3/plp/functional3/expression/ExpMaiorQue.java
+Funcional3/src/lf3/plp/functional3/expression/ExpMenorQue.java
+Novo Path:
+Imperativa2/src/li2/plp/expressions2/expression/ExpMaiorQue.java
+Imperativa2/src/li2/plp/expressions2/expression/ExpMenorQue.java
 
-test soma() {
-            (this).calc.setValor(3);
-            (this).calc.soma(2);
-            assert(5, ((this).calc).valor)
-        },
+Atualização do Parser para reconhecer as novas expressões:
+PExpMaiorQue()
+PExpMenorQue()
+Imperativa2/src/li2/plp/imperative2/parser/Imperative2.jj
+
+No Applet/src/applet/InterpretadorPLP.java: Aumento da janela do applet, adicionando o botão de **mutar** que chama o método mutarCodigo. 
+(Feito baseado no botão executar)
+
+- Em Applet/src/applet/MultiInterpretador.java
+
+No **mutarCodigo** já pode ser tratado o _sourceCode_ e a _listaEntrada_ e fazer a mutação ali mesmo, nessa implementação. 
+Depois de tratar o sourceCode é possível mostrar na parte de mensagens, com um messageBoard.append(sourceCode);
+
+Trabalhos futuros
+- Em Applet/src/applet/MultiInterpretador.java está definido o método **mutarCodigo**. Ele recebe o código e a lista de entrada como Strings. 
+A partir daqui é que iria entrar no contexto da classe Programa que chamaria a Interface Comando e daí teria que escrever o método de mutate nas classes que implementam Comando.
 
 
 
-### Exemplo - Teste de Mutação
+![MutateTest](https://drive.google.com/file/d/1EdWd9q-4YKCTt33dgK__gRzw_t7htQbg/view?usp=sharing)
 
-proc MutSoma(int valor) {
-            this.valor := this.valor += valor
-        },```
-
-Resultado esperado
+Código completo do projeto, disponível em: [Projeto Mutate PLP - Vitoria Pena](https://github.com/vitoriapena/PLP)
 
 
+```Exemplo - escreveRecursivo
+
+{ var b = 3,
+  proc escreveRecursivo (int a) {
+      if {(a > 2)} then {
+        var x = 0; x := a - 1;
+        write ("Olá");
+        call escreveRecursivo(x)
+      } else skip
+  };
+  call escreveRecursivo(b)
 
 
 
 
-
-
-***
