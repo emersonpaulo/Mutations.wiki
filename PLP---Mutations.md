@@ -113,15 +113,69 @@ Importação de _ExpMaiorQue_ e _ExpMenorQue_ da linguagem **Funcional3**:
 Funcional3/src/lf3/plp/functional3/expression/ExpMaiorQue.java
 Funcional3/src/lf3/plp/functional3/expression/ExpMenorQue.java
 
+
+public class ExpMaiorQue extends ExpBinaria {
+	public ExpMaiorQue(Expressao esq, Expressao dir) {
+		super(esq, dir, ">");
+	}
+
+	public Valor avaliar(AmbienteExecucao amb) throws VariavelNaoDeclaradaException, VariavelJaDeclaradaException {
+		return new ValorBooleano(
+			((ValorInteiro) getEsq().avaliar(amb)).valor() >
+			((ValorInteiro) getDir().avaliar(amb)).valor() );
+	}
+	
+	protected boolean checaTipoElementoTerminal(AmbienteCompilacao ambiente)
+			throws VariavelNaoDeclaradaException, VariavelJaDeclaradaException {
+		return (getEsq().getTipo(ambiente).eInteiro() && getDir().getTipo(ambiente).eInteiro());
+	}
+
+	public Tipo getTipo(AmbienteCompilacao ambiente) {
+		return TipoPrimitivo.BOOLEANO;
+	}
+	
+	public ExpMaiorQue clone() {
+		return new ExpMaiorQue(this.esq.clone(), this.dir.clone());
+	}
+}
+
 Novo Path:
 
 Imperativa2/src/li2/plp/expressions2/expression/ExpMaiorQue.java
 Imperativa2/src/li2/plp/expressions2/expression/ExpMenorQue.java
 
+
+
 Atualização do Parser para reconhecer as novas expressões:
 PExpMaiorQue()
 PExpMenorQue()
 Imperativa2/src/li2/plp/imperative2/parser/Imperative2.jj
+
+
+´´´ExpMaiorQue PExpMaiorQue() :
+{
+	Expressao esq;
+	Expressao dir;
+}
+{
+	esq = PExpPrimaria()
+	<GT>
+	dir = PExpressao()
+	{return new ExpMaiorQue(esq, dir);}
+}
+
+ExpMenorQue PExpMenorQue() :
+{
+	Expressao esq;
+	Expressao dir;
+}
+{
+	esq = PExpPrimaria()
+	<LT>
+	dir = PExpressao()
+	{return new ExpMenorQue(esq, dir);}
+}
+
 
 No Applet/src/applet/InterpretadorPLP.java: Aumento da janela do applet, adicionando o botão de **mutar** que chama o método mutarCodigo. 
 (Feito baseado no botão executar)
