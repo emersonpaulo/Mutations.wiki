@@ -44,7 +44,7 @@ Utilizando o Major para o programa Banker - usado como exemplo.
 
 Resultado da execução anterior
 
-`1:ROR:!=(int,int):<(int,int):banker.Banker@<init>(int[][],int[][],int[][],int[][],int,int):14:need.length != np |==> need.length < np
+'''1:ROR:!=(int,int):<(int,int):banker.Banker@<init>(int[][],int[][],int[][],int[][],int,int):14:need.length != np |==> need.length < np
 2:ROR:!=(int,int):>(int,int):banker.Banker@<init>(int[][],int[][],int[][],int[][],int,int):14:need.length != np |==> need.length > np
 3:ROR:!=(int,int):TRUE(int,int):banker.Banker@<init>(int[][],int[][],int[][],int[][],int,int):14:need.length != np |==> true
 4:ROR:!=(int,int):<(int,int):banker.Banker@<init>(int[][],int[][],int[][],int[][],int,int):14:allocate.length != np |==> allocate.length < np
@@ -185,7 +185,7 @@ Resultado da execução anterior
 139:STD:<BREAK>:<NO-OP>:banker.Banker@isSafe():66:break; |==> <NO-OP>
 140:ROR:==(int,int):<=(int,int):banker.Banker@isSafe():69:j == np |==> j <= np
 141:ROR:==(int,int):>=(int,int):banker.Banker@isSafe():69:j == np |==> j >= np
-142:ROR:==(int,int):FALSE(int,int):banker.Banker@isSafe():69:j == np |==> false`
+142:ROR:==(int,int):FALSE(int,int):banker.Banker@isSafe():69:j == np |==> false'''
 
 
 
