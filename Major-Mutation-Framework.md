@@ -49,15 +49,14 @@ https://github.com/emersonpaulo/Mutations/blob/main/MajorPassos/mutantsmutantsBa
 
 
 #Anexos
-[1] 
-[2]
-[3]
-[4]
+
 
 
 # Referências
 [1] https://stackoverflow.com/questions/35786509/how-to-add-major-compiler-framework
+
 [2] https://git-scm.com/about
+
 [3] 
 
 
