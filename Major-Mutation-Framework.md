@@ -7,13 +7,25 @@ Major é uma estrutura de análise de mutação de código, dividida em duas eta
 
 
 
-# Como instalar
+# Como utilizar
 
-
+Na página oficial do Major Framework, http://mutation-testing.org/, na aba downloads, está disponível a pasta com os arquivos necessários para a utilização. Os passos abaixo são para o sistema operacional Windows (10).
+Passos:
+1) Verifica se tem o java instalado na máquina, se não tiver, [Java download - clica aqui](https://www.java.com/pt-BR/download/ie_manual.jsp?locale=pt_BR) e faz a instalação.
+2) Faça o download do arquivo, na data de escrita deste material a versão é 1.3.5.
+3) Descompacta a pasta baixada, como sugestão, deixa em C:
+4) Seguindo o documento oficial disponível na página do framework, abre o terminal e executa o comando "major$ javac -version" a saída desse comando precisa ser "javac 1.7.0-Major-v1.3.5". Nesse passo, verificamos que estamos conseguindo usar o compilador contido na pasta do framework.
+4.1) Caso não tenha essa saída em seu terminal, aponte a basta major/bin no PATH das variáveis de ambiente.
+4.2) Após o passo anterior, se mesmo assim não tiver a saída esperada, no terminal, usa o comando, mudando de acordo com o seu ambiente:
+`export PATH="/Users/username/Desktop/major-1.1.7_jre7/major/bin:$PATH"`
+5)
 
 # Estrutura
 
 
 
 # Testes
+# Referências
+[1] https://stackoverflow.com/questions/35786509/how-to-add-major-compiler-framework
+
 
