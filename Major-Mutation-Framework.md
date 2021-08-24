@@ -36,9 +36,15 @@ Ps.:
 # Testes
 Na página do framework vem disponibilizado um exemplo de código p
 
+Utilizando o Major para o programa Banker - usado como exemplo.
+
+![ProgramaBanker](https://github.com/emersonpaulo/Mutations/blob/main/MajorPassos/Passo05_exemploBanker.PNG)
+
 #Arquivos de logs
 
+Resultado da execução anterior
 
+[https://github.com/emersonpaulo/Mutations/blob/main/MajorPassos/mutantsmutantsBankerALL.log](Logs-ALL-Banker-Mutation)
 
 #Anexos
 [1] 
