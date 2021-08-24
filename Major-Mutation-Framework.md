@@ -18,6 +18,7 @@ Passos:
 4.1) Caso não tenha essa saída em seu terminal, aponte a basta major/bin no PATH das variáveis de ambiente.
 4.2) Após o passo anterior, se mesmo assim não tiver a saída esperada, no terminal, usa o comando, mudando de acordo com o seu ambiente [1]:
 `export PATH="/Users/username/Desktop/major-1.1.7_jre7/major/bin:$PATH"`
+Ps.:
 4.3) No meu ambiente foi preciso instalar o git disponível em: https://git-scm.com/download/win. Imagens em anexo.
 
 5)
