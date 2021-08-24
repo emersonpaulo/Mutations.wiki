@@ -19,7 +19,12 @@ Passos:
 4.2) Após o passo anterior, se mesmo assim não tiver a saída esperada, no terminal, usa o comando, mudando de acordo com o seu ambiente [1]:
 `export PATH="/Users/username/Desktop/major-1.1.7_jre7/major/bin:$PATH"`
 Ps.:
-4.3) No meu ambiente foi preciso instalar o git disponível em: https://git-scm.com/download/win. Imagens em anexo.
+4.3) No meu ambiente foi preciso instalar o git [2] disponível em: https://git-scm.com/download/win. 
+
+
+![Resultado esperado](https://github.com/emersonpaulo/Mutations/blob/main/MajorPassos/Passo01.PNG)
+
+
 
 5)
 
@@ -32,7 +37,20 @@ Na página do framework vem disponibilizado um exemplo de código p
 
 #Arquivos de logs
 
+
+
+#Anexos
+[1] 
+[2]
+[3]
+[4]
+
+
 # Referências
 [1] https://stackoverflow.com/questions/35786509/how-to-add-major-compiler-framework
+[2] https://git-scm.com/about
+[3] 
+
+
 
 
