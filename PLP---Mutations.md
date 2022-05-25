@@ -59,7 +59,9 @@ TOKEN : /* OPERATORS */
 ### Operadores Implementados para Mutação
 ```
 1. "+"  <> "-"
-2. "*" <> "/"
+2. "and" <> "or"
+3. "<" <> ">"
+4. "<=" <> "=>"
 ```
 
 
