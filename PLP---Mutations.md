@@ -26,7 +26,7 @@ linguagem Imperativa2: Estende a Linguagem Imperativa 1 com procedimentos parame
 
 2. Desenvolver Mutação nos operadores já utilizados e desenvolvidos nos projetos anteriores.
 
-### PARSES IMPLEMENTADOS
+### Parse de operadores implementado
 ```
 TOKEN : /* OPERATORS */
 {
@@ -109,6 +109,14 @@ ExpBinaria ::= Expressao "+" Expressao
 
     | Expressao "++" Expressao
 
+    | Expressao "<" Expressao
+
+    | Expressao ">" Expressao
+
+    | Expressao "<=" Expressao
+
+    | Expressao "=>" Expressao
+
 ComandoDeclaracao :: = "{" Declaracao ";" Comando "}"
 
 Declaracao ::= DeclaracaoVariavel
@@ -140,50 +148,14 @@ ListaExpressao ::= Expressao | Expressao, ListaExpressao
 ### BNF atualizada
 
 ```
-ExpMaiorQue PExpMaiorQue() :
-{
-	Expressao esq;
-	Expressao dir;
-}
-{
-	esq = PExpPrimaria()
-	<GT>
-	dir = PExpressao()
-	{return new ExpMaiorQue(esq, dir);}
-}
-ExpMenorQue PExpMenorQue() :
-{
-	Expressao esq;
-	Expressao dir;
-}
-{
-	esq = PExpPrimaria()
-	<LT>
-	dir = PExpressao()
-	{return new ExpMenorQue(esq, dir);}
-}
-ExpMaiorIgualQue PExpMaiorIgualQue() :
-{
-	Expressao esq;
-	Expressao dir;
-}
-{
-	esq = PExpPrimaria()
-	<GE>
-	dir = PExpressao()
-	{return new ExpMaiorIgualQue(esq, dir);}
-}
-ExpMenorIgualQue PExpMenorIgualQue() :
-{
-	Expressao esq;
-	Expressao dir;
-}
-{
-	esq = PExpPrimaria()
-	<LE>
-	dir = PExpressao()
-	{return new ExpMenorIgualQue(esq, dir);}
-}
+    | Expressao "<" Expressao
+
+    | Expressao ">" Expressao
+
+    | Expressao "<=" Expressao
+
+    | Expressao "=>" Expressao
+
 ```
 
 ### Palavras chaves LI2:
