@@ -26,9 +26,43 @@ linguagem Imperativa2: Estende a Linguagem Imperativa 1 com procedimentos parame
 
 2. Desenvolver Mutação nos operadores já utilizados e desenvolvidos nos projetos anteriores.
 
-* Operadores Implementados
+### Operadores já implementados na LI
+```
+TOKEN : /* OPERATORS */
+{
+  < ATTRIB: ":=" >
+| < ASSIGN: "=" >
+| < GT: ">" >
+| < LT: "<" >
+| < BANG: "!" >
+| < TILDE: "~" >
+| < HOOK: "?" >
+| < COLON: ":" >
+| < EQ: "==" >
+| < LE: "<=" >
+| < GE: ">=" >
+| < NE: "!=" >
+| < SC_OR: "||" >
+| < SC_AND: "&&" >
+| < CONCAT: "++" >
+| < PLUS: "+" >
+| < MINUS: "-" >
+| < STAR: "*" >
+| < SLASH: "/" >
+| < BIT_AND: "&" >
+| < BIT_OR: "|" >
+| < XOR: "^" >
+| < REM: "%" >
+}
+```
+
+### Operadores Implementados para Mutação
+```
 1. "+"  <> "-"
 2. "*" <> "/"
+```
+
+
 
 ## LI2
 ### BNF Atual
