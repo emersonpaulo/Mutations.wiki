@@ -140,9 +140,9 @@ ListaExpressao ::= Expressao | Expressao, ListaExpressao
 
 ### BNF atualizada
 
-```
-ExpBinaria ::= Expressao "+" Expressao
 
+ExpBinaria ::= Expressao "+" Expressao
+```
     | Expressao "<" Expressao
 
     | Expressao ">" Expressao
