@@ -203,9 +203,17 @@ ListaExpressao ::= Expressao | Expressao, ListaExpressao
 
 ### Output LI2
 
-**"sintaxe verificada com sucesso!**
-**resultado com mutante = **
+#### Sem Mutante:
+sintaxe verificada com sucesso!
 
+testA : sucesso  
+testB : FALHOU - Esperava "3" mas era "1"  
+
+#### Com Mutante:
+sintaxe verificada com sucesso!
+
+testA com mutante : FALHOU - Esperava "2" mas era "0"  
+testB com mutante : FALHOU - Esperava "true" mas era "false"  
 
 ### Links para o repositório
 * [Imperativa2](https://github.com/barbosamaatheus/PLP/tree/master/Imperativa2)
