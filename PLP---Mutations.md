@@ -208,10 +208,10 @@ sintaxe verificada com sucesso!
 
 testA : sucesso  
 testB : FALHOU - Esperava "3" mas era "1"  
-
+```
 ![TestarSemMutante](https://github.com/emersonpaulo/Mutations/blob/main/Imperativa2_testar.png)
 
-```
+
 #### Com Mutante:
 ```
 sintaxe verificada com sucesso!
