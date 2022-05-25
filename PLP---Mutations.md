@@ -109,13 +109,6 @@ ExpBinaria ::= Expressao "+" Expressao
 
     | Expressao "++" Expressao
 
-    | Expressao "<" Expressao
-
-    | Expressao ">" Expressao
-
-    | Expressao "<=" Expressao
-
-    | Expressao "=>" Expressao
 
 ComandoDeclaracao :: = "{" Declaracao ";" Comando "}"
 
@@ -148,6 +141,8 @@ ListaExpressao ::= Expressao | Expressao, ListaExpressao
 ### BNF atualizada
 
 ```
+ExpBinaria ::= Expressao "+" Expressao
+
     | Expressao "<" Expressao
 
     | Expressao ">" Expressao
