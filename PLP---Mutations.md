@@ -66,7 +66,7 @@ TOKEN : /* OPERATORS */
 
 ## LI2
 ### BNF Atual
-
+```
 Programa ::= Comando
 
 Comando ::= Atribuicao
@@ -137,12 +137,12 @@ IO ::= "write" "(" Expressao ")" | "read" "(" Id ")"
 ChamadaProcedimento ::= "call" Id "(" [ ListaExpressao ] ")" 
 
 ListaExpressao ::= Expressao | Expressao, ListaExpressao
-
+```
 ### BNF atualizada
 
-
-ExpBinaria ::= Expressao "+" Expressao
 ```
+ExpBinaria ::= Expressao "+" Expressao
+
     | Expressao "<" Expressao
 
     | Expressao ">" Expressao
@@ -154,16 +154,16 @@ ExpBinaria ::= Expressao "+" Expressao
 ```
 
 ### Palavras chaves LI2:
-
+```
 * "test" -> Declara uma função de teste
 * "test_setup" -> Declara uma função que é executada antes cada teste 
 * "test_teardown" -> Declara uma função que é executada após cada teste
 * "assert_true" -> Asserção unária positiva de valor booleano
 * "assert_false" -> Asserção unária negativa de valor booleano
 * "assert" -> Asserção binária de demais valores
-
+```
 ### Sintaxe LI2
-
+```
 {
     var a = 0,
     var b = 0,
@@ -195,21 +195,23 @@ ExpBinaria ::= Expressao "+" Expressao
 
     skip
 }
-
+```
 ### Output LI2
 
 #### Sem Mutante:
+```
 sintaxe verificada com sucesso!
 
 testA : sucesso  
 testB : FALHOU - Esperava "3" mas era "1"  
-
+```
 #### Com Mutante:
+```
 sintaxe verificada com sucesso!
 
 testA com mutante : FALHOU - Esperava "2" mas era "0"  
 testB com mutante : FALHOU - Esperava "true" mas era "false"  
-
+```
 ### Links para o repositório
 * [Imperativa2](https://github.com/barbosamaatheus/PLP/tree/master/Imperativa2)
 
