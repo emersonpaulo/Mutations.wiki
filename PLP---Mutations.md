@@ -139,6 +139,7 @@ ListaExpressao ::= Expressao | Expressao, ListaExpressao
 
 ### BNF atualizada
 
+```
 ExpMaiorQue PExpMaiorQue() :
 {
 	Expressao esq;
@@ -183,7 +184,7 @@ ExpMenorIgualQue PExpMenorIgualQue() :
 	dir = PExpressao()
 	{return new ExpMenorIgualQue(esq, dir);}
 }
-
+```
 
 ### Palavras chaves LI2:
 
