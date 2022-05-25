@@ -15,9 +15,10 @@ linguagem Imperativa2: Estende a Linguagem Imperativa 1 com procedimentos parame
 
 ### Projeto
 
-Apresentação: https://docs.google.com/presentation/d/1A0Oz311jgRxmkyJjk7zCp0rNJxyaAZgzCv9edka_qDQ/edit?usp=sharing
+* Apresentação: https://docs.google.com/presentation/d/1A0Oz311jgRxmkyJjk7zCp0rNJxyaAZgzCv9edka_qDQ/edit?usp=sharing
 (restrito ao domínio @cin.ufpe.br)
-Desenvolvimento: Emerson Paulo Soares de Souza (epss@cin.ufpe.br / github.com/emersonpaulo) | Matheus Barbosa de Oliveira (mbo2@cin.ufpe.br/github.com/barbosamaatheus)
+
+* Desenvolvimento: Emerson Paulo Soares de Souza (epss@cin.ufpe.br / github.com/emersonpaulo) | Matheus Barbosa de Oliveira (mbo2@cin.ufpe.br/github.com/barbosamaatheus)
 
 ### Objetivo 
 
