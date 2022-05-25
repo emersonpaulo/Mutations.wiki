@@ -217,6 +217,8 @@ testA com mutante : FALHOU - Esperava "2" mas era "0"
 testB com mutante : FALHOU - Esperava "true" mas era "false"  
 ```
 
+![MutarCodigo](https://github.com/emersonpaulo/Mutations/blob/main/Mutar.png)
+
 
 ### Links para o repositório
 * [Imperativa2](https://github.com/barbosamaatheus/PLP/tree/master/Imperativa2)
