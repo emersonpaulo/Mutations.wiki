@@ -216,7 +216,7 @@ sintaxe verificada com sucesso!
 testA com mutante : FALHOU - Esperava "2" mas era "0"  
 testB com mutante : FALHOU - Esperava "true" mas era "false"  
 ```
-![MutarCodigo](https://drive.google.com/file/d/1XY3stB1yqh4qQenx6qhQPIE1Qqp0fjf3/view?usp=sharing)
+
 
 ### Links para o repositório
 * [Imperativa2](https://github.com/barbosamaatheus/PLP/tree/master/Imperativa2)
